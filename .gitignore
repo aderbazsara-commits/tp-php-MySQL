@@ -1,0 +1,5 @@
+tp06-upload/uploads/*
+!tp06-upload/uploads/.htaccess
+!tp06-upload/uploads/.gitkeep
+.idea/
+.vscode/
