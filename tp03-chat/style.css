@@ -1,0 +1,6 @@
+body{font-family:system-ui,sans-serif;max-width:640px;margin:30px auto;padding:0 16px}
+#box{height:380px;overflow-y:auto;border:1px solid #ddd;border-radius:6px;padding:10px;background:#fafafa}
+.msg{margin:6px 0}.msg .meta{color:#6b7280;font-size:12px}.msg b{color:#2563eb}
+form{display:flex;gap:6px;margin-top:10px}
+input{flex:1;padding:8px}button{padding:8px 12px;background:#2563eb;color:#fff;border:0;border-radius:4px;cursor:pointer}
+.error{padding:10px;background:#fee2e2;border:1px solid #fca5a5;margin:10px 0}
