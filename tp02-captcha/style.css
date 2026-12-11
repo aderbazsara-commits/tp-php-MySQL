@@ -1,0 +1,6 @@
+body{font-family:system-ui,sans-serif;max-width:480px;margin:40px auto;padding:0 16px}
+input,button{padding:8px;margin:4px 0}
+button{background:#2563eb;color:#fff;border:0;border-radius:4px;cursor:pointer}
+.row{display:flex;gap:8px;align-items:center}
+.error{padding:10px;background:#fee2e2;border:1px solid #fca5a5;margin:10px 0}
+.ok{padding:10px;background:#dcfce7;border:1px solid #86efac;margin:10px 0}
